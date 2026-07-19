@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ITC — Foreplay</title>
+<title>Tenderware — Foreplay</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,300;1,400&family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -598,7 +598,7 @@
     overflow: hidden; position: relative;
   }
   .content-wrap::before {
-    content: "✿  itc_foreplay ♡";
+    content: "✿  tenderware_foreplay ♡";
     display: block;
     margin: 0 calc(-1 * clamp(22px, 4vw, 38px)) clamp(16px, 3vh, 24px);
     padding: 11px 18px;
@@ -770,7 +770,7 @@
 <!-- HUD -->
 <div class="hud">
   <div class="strip top">
-    <span>ITC <b>// v0.1</b></span>
+    <span>Tenderware <b>// v0.1</b></span>
     <span class="rec">REC</span>
   </div>
   <div class="strip bot"></div>
@@ -784,7 +784,7 @@
 <div class="screen active" id="welcome">
   <div class="content-wrap">
     <div class="meta">
-      <span class="badge"><span class="dot"></span>Intimacy Tech Coalition</span>
+      <span class="badge"><span class="dot"></span>Tenderware</span>
       <span class="thread"><b>// day one</b></span>
     </div>
 
@@ -806,15 +806,15 @@
 <div class="screen" id="who">
   <div class="content-wrap">
     <div class="meta">
-      <span class="badge"><span class="dot"></span>Intimacy Tech Coalition</span>
+      <span class="badge"><span class="dot"></span>Tenderware</span>
       <span class="thread"><b>// who we are</b></span>
     </div>
 
     <div class="manifesto">
-      <h2 class="pink">Welcome to the Coalition, <span class="uname">friend</span>.</h2>
+      <h2 class="pink">Welcome to Tenderware, <span class="uname">friend</span>.</h2>
       <p>We've been waiting for you.</p>
-      <p>The Coalition was founded by sex workers, queers, kinksters, and feminists &mdash; the people who actually know how intimacy works.</p>
-      <p>The Intimacy Tech Coalition is a brain trust and a standards body. The companies building intimacy AI come to us. The policymakers writing the rules come to us. And we tell them &mdash; generously, expensively &mdash; how consent actually works, how desire actually moves, how you hold a person through something tender or intense without ever dropping them.</p>
+      <p>Tenderware was founded by sex workers, queers, kinksters, and feminists &mdash; the people who actually know how intimacy works.</p>
+      <p>Tenderware is a brain trust and a standards body. The companies building intimacy AI come to us. The policymakers writing the rules come to us. And we tell them &mdash; generously, expensively &mdash; how consent actually works, how desire actually moves, how you hold a person through something tender or intense without ever dropping them.</p>
       <p>The founders know this because they've <em>done</em> it. For years. On purpose. Reading what someone needs before they can name it, making a conversation about boundaries part of the seduction instead of a form to sign, knowing the exact moment to lean in and the exact moment to slow down &mdash; that isn't a soft skill, <span class="uname">friend</span>. It's a discipline. And here, it's the curriculum.</p>
       <p>So we don't rent it out by the hour. We write the standard; they build to it. The afterthought is now the authority &mdash; which, frankly, is how it always should have been.</p>
       <p><strong>Welcome to the work. You're going to be very good at it.</strong></p>
@@ -830,7 +830,7 @@
 <div class="screen" id="values">
   <div class="content-wrap">
     <div class="meta">
-      <span class="badge"><span class="dot"></span>Intimacy Tech Coalition</span>
+      <span class="badge"><span class="dot"></span>Tenderware</span>
       <span class="thread"><b>// our values</b></span>
     </div>
 
@@ -853,7 +853,7 @@
 <div class="screen" id="role">
   <div class="content-wrap">
     <div class="meta">
-      <span class="badge"><span class="dot"></span>Intimacy Tech Coalition</span>
+      <span class="badge"><span class="dot"></span>Tenderware</span>
       <span class="thread"><b>// your role</b></span>
     </div>
 
@@ -1135,7 +1135,7 @@
   let current = 'welcome';
 
   // ---- NAME ----
-  let userName = (localStorage.getItem('itc_name') || '').trim();
+  let userName = (localStorage.getItem('tenderware_name') || '').trim();
   function applyName() {
     const n = userName || 'friend';
     document.querySelectorAll('.uname').forEach(el => el.textContent = n);
@@ -1143,7 +1143,7 @@
   function submitName() {
     const f = document.getElementById('nameField');
     const v = (f ? f.value : '').trim();
-    if (v) { userName = v; localStorage.setItem('itc_name', v); }
+    if (v) { userName = v; localStorage.setItem('tenderware_name', v); }
     applyName();
     goTo('who');
   }
